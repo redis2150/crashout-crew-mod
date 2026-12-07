@@ -1,0 +1,7 @@
+{
+  "package": "crashout-crew-mod",
+  "target": "Crashout Crew",
+  "version": "v3.7.6",
+  "arch": "x86_64",
+  "salt": "1faeda"
+}
